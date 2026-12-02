@@ -1,16 +1,16 @@
 
 
-                       term  ::=  argument<NO_WHITESPACE>( ( "[" "..." argument "]" ) 
+                       term  ::=  argument<NO_WHITESPACE>"[" ` ( ( argument "..." argument ) 
 
-                                                         | ( "[" argument "..." argument "]" ) 
+                                                               | ( argument "..." ) 
+          
+                                                               | ( "..." argument ) 
 
-                                                         | ( "[" argument "..." "]" ) 
-      
-                                                         ) (20)
+                                                               ) "]" (-32)
 
-                               |  argument "+" argument
+                               |  argument "+" ` argument (-31)
 
-                               |  "|" argument "|"
+                               |  "|" argument "|" (30)
 
                                ;
 
