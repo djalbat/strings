@@ -4,9 +4,10 @@
 
                                                                | ( "..." argument ) 
   
-                                                               ) "]" (-107)
+                                                               ) "]" - STRINGS_SLICE
 
-                               |  "|" (argument) "|" (106)
+                               |  "|" (argument) "|"                 - STRINGS_LENGTH
 
                                ;
+
 
